@@ -1,0 +1,31 @@
+{
+  "name": "envcheck",
+  "version": "0.1.0",
+  "description": "Audit dotenv files for committed secrets, debug flags, and permissive defaults",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "envcheck": "bin/envcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dotenv",
+    "secrets",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
